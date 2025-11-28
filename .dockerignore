@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.venv
+.env
+.git
+.gitignore
+README.md
+Sample Document 1.pdf
+Sample Document 2.pdf
+Sample Document 3.pdf

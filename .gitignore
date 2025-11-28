@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+.env
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Local data or documents
+Sample Document 1.pdf
+Sample Document 2.pdf
+Sample Document 3.pdf
+
+# Google Cloud SDK bundle
+google-cloud-cli-darwin-arm.tar.gz
+
+google-cloud-sdk/
